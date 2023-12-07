@@ -1,0 +1,1 @@
+Here a description of the Estimator class and its use will be written.
