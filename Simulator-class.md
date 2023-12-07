@@ -1,1 +1,1 @@
-Here a description of the model class and its use will be written.
+Here a description of the Simulator class and its use will be written.
